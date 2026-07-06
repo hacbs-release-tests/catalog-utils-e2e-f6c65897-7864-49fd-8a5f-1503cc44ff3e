@@ -86,7 +86,7 @@ spec:
       runAsUser: 1001
   steps:
     - name: create-advisory
-      image: quay.io/konflux-ci/release-service-utils@sha256:71a99d12d920fcc157e08e5dc9894fbc4bce42328e9c2f58dc53411278858d91
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:aafb3a0b6ecfa1497f1c5b63d33ce1e36d200e3601c3461de01aa725cbceeb57
       computeResources:
         limits:
           memory: 512Mi
